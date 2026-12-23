@@ -1,6 +1,6 @@
 module github.com/madebymode/traefik-forward-auth
 
-go 1.27.5
+go 1.27.0
 
 require (
 	github.com/coreos/go-oidc v2.5.0+incompatible
